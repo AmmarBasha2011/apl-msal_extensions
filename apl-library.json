@@ -1,0 +1,20 @@
+{
+  "name": "msal_extensions",
+  "package": "msal-extensions",
+  "version": "1.0.0",
+  "title": "مكتبة msal_extensions للغة APL",
+  "description": "مكتبة msal_extensions للغة APL. كلمات عربية للغة APL تلف حزمة msal_extensions.",
+  "entry": "msal_extensions_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "msal-extensions"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "msal_extensions"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-msal_extensions"
+}
