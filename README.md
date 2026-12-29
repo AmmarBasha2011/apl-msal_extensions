@@ -1,3 +1,5 @@
+Last updated: 2026-12-10
+
 # مكتبة msal_extensions للغة APL
 
 مكتبة msal_extensions للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `msal_extensions`.
